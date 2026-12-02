@@ -1,6 +1,6 @@
 cask "magical" do
-  version "0.7.0"
-  sha256 "758c85f570272b56a364e6b8e9daab61e38d4b42ba7ebff9a45417195962d0a1"
+  version "0.8.0"
+  sha256 "7e944729447eb79ab15e8445fc8454be976f637e449f2dd5ba122f639b6bda2d"
 
   url "https://github.com/alxhslm/magic-apps/releases/download/magical-v#{version}/Magical-#{version}-arm64.dmg"
   name "Magical"
