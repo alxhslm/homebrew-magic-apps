@@ -1,6 +1,6 @@
 cask "magimail" do
-  version "0.12.0"
-  sha256 "c730e6330f4684ac9bb09af7955118b2b6ae9dbdf3bb692556a36e6f10f97021"
+  version "0.13.0"
+  sha256 "faad78432f86e53490d7bd28fcf98ea28bffb2484c7afe0f61a65c30f6215e67"
 
   url "https://github.com/alxhslm/magic-apps/releases/download/magimail-v#{version}/Magimail-#{version}-arm64.dmg"
   name "Magimail"
